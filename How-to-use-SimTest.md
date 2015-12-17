@@ -1,1 +1,1 @@
-You use it and then it works. Read [[Readme.md]Readme] for more information.
+You use it and then it works. Read [[Readme.md]link|Readme] for more information.
